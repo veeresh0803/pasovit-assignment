@@ -1,0 +1,23 @@
+post https://localhost:3000/login/
+Content-Type: application/json
+
+{
+  "username": "user1",
+  "password":"password1"
+}
+
+get https://localhost:3000/register
+
+get http://localhost:3000/todos
+
+post http://localhost:3000/todos
+Content-Type: application/json
+
+{
+  "name": "name1",
+  "task":"task1"
+}
+
+
+
+
